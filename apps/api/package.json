@@ -1,0 +1,23 @@
+{
+  "name": "@travel-ai/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@travel-ai/types": "*",
+    "@travel-ai/utils": "*",
+    "fastify": "^5.3.3"
+  },
+  "devDependencies": {
+    "@travel-ai/config": "*",
+    "@types/node": "^20",
+    "tsx": "^4.19.4",
+    "typescript": "^5"
+  }
+}
